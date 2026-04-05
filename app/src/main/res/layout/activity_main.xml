@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000">
+
+    <TextureView
+        android:id="@+id/video_previewer_surface"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <TextView
+        android:id="@+id/mgrs_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginLeft="20dp"
+        android:background="#80000000"
+        android:padding="10dp"
+        android:text="MGRS: SİNYAL BEKLENİYOR..."
+        android:textColor="#00FF00"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentRight="true"
+        android:layout_centerVertical="true"
+        android:layout_marginRight="15dp"
+        android:orientation="vertical"
+        android:background="#60000000"
+        android:padding="8dp">
+
+        <Button
+            android:id="@+id/btn_mode_photo"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="FOTO MOD"
+            android:textSize="11sp"
+            android:layout_marginBottom="5dp"/>
+
+        <Button
+            android:id="@+id/btn_capture"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="ÇEK"
+            android:textSize="11sp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#FF5722"/>
+
+        <Button
+            android:id="@+id/btn_mode_video"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="VİDEO MOD"
+            android:textSize="11sp"
+            android:layout_marginBottom="5dp"/>
+
+        <ToggleButton
+            android:id="@+id/btn_record"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:textOn="DURDUR"
+            android:textOff="KAYDET"
+            android:textSize="11sp"
+            android:backgroundTint="#4CAF50"/>
+
+        <Button
+            android:id="@+id/btn_share"
+            android:layout_width="100dp"
+            android:layout_height="50dp"
+            android:text="PAYLAŞ"
+            android:textSize="11sp"
+            android:backgroundTint="#2196F3"
+            android:layout_marginTop="20dp"/>
+    </LinearLayout>
+</RelativeLayout>

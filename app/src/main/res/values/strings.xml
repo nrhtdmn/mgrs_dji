@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">MGRS_DJI</string>
+    <string name="action_settings">Ayarlar</string>
+    <string name="disconnected">Bağlantı Kesildi</string>
+    <string name="product_information">Cihaz Bilgisi</string>
+    <string name="connection_loose">Durum: Dron Bağlı Değil</string>
+    <string name="model_not_available">Model Bulunamadı</string>
+    <string name="push_info">Anlık Bilgi</string>
+    <string name="sdk_version">DJI SDK Sürümü: %1$s</string>
+</resources>
